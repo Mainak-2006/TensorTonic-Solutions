@@ -22,6 +22,7 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 
 | Problem | Description |
 |---|---|
+| [Functional Array Update](https://www.tensortonic.com/problems/jax-l01-functional-array-update?utm_source=github&utm_medium=community&utm_campaign=solutions) | Build a weighted histogram in JAX with indexed updates that return new arrays, so repeated bins accumulate and out-of-range indices are ignored under jit. |
 | [Make Diagonal Matrix](https://www.tensortonic.com/problems/make-diagonal?utm_source=github&utm_medium=community&utm_campaign=solutions) | Construct a square diagonal matrix from a one-dimensional vector while setting every off-diagonal entry to zero. |
 
 View my verified ML profile: [TensorTonic profile](https://www.tensortonic.com/profile/mainakkundu13?utm_source=github&utm_medium=community&utm_campaign=solutions)

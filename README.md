@@ -24,6 +24,7 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 |---|---|
 | [Functional Array Update](https://www.tensortonic.com/problems/jax-l01-functional-array-update?utm_source=github&utm_medium=community&utm_campaign=solutions) | Build a weighted histogram in JAX with indexed updates that return new arrays, so repeated bins accumulate and out-of-range indices are ignored under jit. |
 | [Make Diagonal Matrix](https://www.tensortonic.com/problems/make-diagonal?utm_source=github&utm_medium=community&utm_campaign=solutions) | Construct a square diagonal matrix from a one-dimensional vector while setting every off-diagonal entry to zero. |
+| [One-Hot Encoding (Multi-class)](https://www.tensortonic.com/problems/one-hot-encoding?utm_source=github&utm_medium=community&utm_campaign=solutions) | Convert multiclass integer labels into a NumPy one-hot matrix with one active column per sample. |
 
 View my verified ML profile: [TensorTonic profile](https://www.tensortonic.com/profile/mainakkundu13?utm_source=github&utm_medium=community&utm_campaign=solutions)
 <!-- tensortonic:end -->
